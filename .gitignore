@@ -1,0 +1,66 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build files
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# Temporary files
+*.tmp
+*.log
+*.cache
+
+# NuGet
+packages/
+
+# Local databases and backups
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.bak
+
+# Sensitive files
+.env
+.env.*
+secrets.json
+
+# Personal employee documents
+Resumes/
+PSA/
+EmployeeDocuments/
+
+
+# Test results
+TestResults/
+*.coverage
+*.coveragexml
+
+# Build artifacts
+artifacts/
+
+# Visual Studio publish profiles
+*.pubxml
+*.publish.xml
+
+
+# SQLite database temporary files
+*.db-journal
+*.sqlite-journal
+
+# Local application data
+App_Data/
+LocalDatabase/
+
+# Application logs
+logs/

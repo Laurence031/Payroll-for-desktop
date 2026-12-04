@@ -1,0 +1,1 @@
+Fix for DataGridView no columns exception: ensure columns are defined before adding rows.

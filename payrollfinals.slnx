@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../PayrollManagementSetup/PayrollManagementSetup.vdproj" Type="Installer">
+    <Build />
+  </Project>
+  <Project Path="payrollfinals.csproj" />
+</Solution>
