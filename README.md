@@ -79,7 +79,9 @@ The payroll calculator also computes SSS, PhilHealth, Pag-IBIG, and withholding 
 
 ## PHP API configuration
 
-The app keeps its temporary hardcoded desktop administrator login. For API access, set these Windows environment variables for the account running the app:
+The desktop administrator login is intentionally hardcoded for prototyping and practicality during development. It is separate from the PHP API administrator account described below and is not suitable for production authentication. Replace it with a secure authentication system before deploying the app for real use.
+
+For API access, set these Windows environment variables for the account running the app:
 
 - `PAYROLL_API_BASE_URL`: API base URL, for example `https://your-service.onrender.com` (HTTPS required except for localhost).
 - `PAYROLL_API_USERNAME` and `PAYROLL_API_PASSWORD`: a Firestore API administrator account. These are separate from the temporary desktop login and must match `/admin_accounts/admin` in Firestore.
