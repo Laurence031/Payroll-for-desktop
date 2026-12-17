@@ -1,6 +1,6 @@
 ﻿using System.Security.Cryptography;
 
-namespace payrollfinals.Services
+namespace payrollfinals.BusinessLogic
 {
     public static class PasswordHasher
     {

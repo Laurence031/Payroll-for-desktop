@@ -1,6 +1,6 @@
 ﻿using payrollfinals.Models;
 
-namespace payrollfinals.Services
+namespace payrollfinals.BusinessLogic
 {
     // Ginagawang buod ang mga time in at time out
     public static class AttendanceCalculator

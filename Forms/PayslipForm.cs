@@ -1,5 +1,5 @@
 ﻿using payrollfinals.Models;
-using payrollfinals.Services;
+using payrollfinals.BusinessLogic;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -8,7 +8,7 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 
-namespace payrollfinals
+namespace payrollfinals.Forms
 {
     public partial class PayslipForm : Form
     {

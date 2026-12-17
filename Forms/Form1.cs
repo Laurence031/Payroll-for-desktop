@@ -1,4 +1,4 @@
-namespace payrollfinals
+namespace payrollfinals.Forms
 {
     public partial class Form1 : Form
     {

@@ -1,7 +1,7 @@
 using payrollfinals.Data;
 using payrollfinals.Models;
 
-namespace payrollfinals.Services
+namespace payrollfinals.BusinessLogic
 {
     public enum TimeClockStatus
     {

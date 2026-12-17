@@ -3,7 +3,7 @@ using System.Net;
 using System.Text.Json;
 using payrollfinals.Data;
 
-namespace payrollfinals
+namespace payrollfinals.Forms
 {
     public partial class MainForm : Form
     {

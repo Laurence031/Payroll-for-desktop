@@ -1,9 +1,9 @@
 ﻿using Guna.UI2.WinForms;
 using payrollfinals.Data;
 using payrollfinals.Models;
-using payrollfinals.Services;
+using payrollfinals.BusinessLogic;
 
-namespace payrollfinals
+namespace payrollfinals.Forms
 {
     public class ResetPasswordForm : Form
     {

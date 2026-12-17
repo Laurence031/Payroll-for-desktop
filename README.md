@@ -29,11 +29,26 @@ The current source includes:
 
 ```text
 payrollfinals/
+├── BusinessLogic/
+│   ├── AttendanceCalculator.cs
+│   ├── GovernmentDeductions.cs
+│   ├── PasswordHasher.cs
+│   ├── PayrollCalculator.cs
+│   ├── PayslipFormatter.cs
+│   └── TimeClockService.cs
 ├── Data/
 │   ├── PayrollApiClient.cs
-│   ├── ApiEmployeeRepository / ApiAttendanceRepository
-│   ├── EmployeeRepository.cs (local repository)
-│   └── Database.cs (legacy local storage)
+│   ├── EmployeeRepository.cs
+│   └── Database.cs
+├── Forms/
+│   ├── AddEmployeeForm.cs
+│   ├── AttendancePage.cs
+│   ├── DashboardPage.cs
+│   ├── Form1.cs
+│   ├── MainForm.cs
+│   ├── PayrollPage.cs
+│   ├── PayslipForm.cs
+│   └── ResetPasswordForm.cs
 ├── Models/
 │   ├── AttendanceRecord.cs
 │   ├── AttendanceSummary.cs
@@ -41,15 +56,6 @@ payrollfinals/
 │   ├── PayrollInput.cs
 │   ├── PayrollResult.cs
 │   └── PayrollSettings.cs
-├── Services/
-│   ├── AttendanceCalculator.cs
-│   ├── GovernmentDeductions.cs
-│   ├── PasswordHasher.cs
-│   ├── PayrollCalculator.cs
-│   └── PayslipFormatter.cs
-├── AddEmployeeForm.cs
-├── DashboardPage.cs
-├── MainForm.cs
 ├── Program.cs
 ├── payrollfinals.csproj
 └── payrollfinals.slnx
@@ -67,7 +73,7 @@ The current payroll settings define:
 | Overtime rate | Hourly rate × 1.25 |
 | Absence deduction | Daily rate × number of absences |
 
-The payroll calculator also computes SSS, PhilHealth, Pag-IBIG, and withholding tax using the formulas currently implemented in `Services/GovernmentDeductions.cs`.
+The payroll calculator also computes SSS, PhilHealth, Pag-IBIG, and withholding tax using the formulas currently implemented in `BusinessLogic/GovernmentDeductions.cs`.
 
 **Important:** These are the formulas currently present in this project's source code. Verify all payroll and statutory deduction rules against current official requirements before using the application for actual payroll processing.
 

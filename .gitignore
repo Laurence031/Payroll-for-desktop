@@ -1,6 +1,7 @@
 
 # Visual Studio
 .vs/
+.idea/
 *.user
 *.suo
 *.userosscache
@@ -48,6 +49,7 @@ TestResults/
 
 # Build artifacts
 artifacts/
+publish/
 
 # Visual Studio publish profiles
 *.pubxml

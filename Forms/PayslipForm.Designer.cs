@@ -1,4 +1,4 @@
-﻿namespace payrollfinals
+﻿namespace payrollfinals.Forms
 {
     partial class PayslipForm
     {

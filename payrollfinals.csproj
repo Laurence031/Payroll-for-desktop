@@ -11,7 +11,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="PayslipForm.Designer.cs" />
+    <Compile Remove="Forms\PayslipForm.Designer.cs" />
   </ItemGroup>
 
   <ItemGroup>

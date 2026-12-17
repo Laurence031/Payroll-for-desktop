@@ -1,6 +1,6 @@
 ﻿using payrollfinals.Models;
 
-namespace payrollfinals.Services
+namespace payrollfinals.BusinessLogic
 {
     public class PayrollCalculator
     {

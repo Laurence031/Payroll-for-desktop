@@ -1,7 +1,7 @@
 ﻿using System.Text;
 using payrollfinals.Models;
 
-namespace payrollfinals.Services
+namespace payrollfinals.BusinessLogic
 {
     public static class PayslipFormatter
     {
