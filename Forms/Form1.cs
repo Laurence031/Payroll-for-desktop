@@ -21,49 +21,9 @@ namespace payrollfinals.Forms
         private System.Windows.Forms.Timer fadeOutTimer =
             new System.Windows.Forms.Timer();
 
-        private string? _savedUser;
-
         public Form1()
         {
             InitializeComponent();
-            // fadeOutTimer.Interval = 20;
-            //  fadeOutTimer.Tick += fadeOutTimer_Tick;
-
-            // Kung may naka-save na session, hindi ipapakita ang login
-            // _savedUser = ReadSavedUser();
-
-            //    Load += (s, e) =>
-            //   {
-            //       if (_savedUser != null) Opacity = 0;
-            //   };
-
-            //    Shown += (s, e) =>
-            //    {
-            //  if (_savedUser == null) return;
-
-            //    string user = _savedUser;
-            //        _savedUser = null;
-
-            //    OpenMain(user);
-            //    Hide();
-            //         Opacity = 1;
-            //  };
-            //   }
-
-            //private void fadeOutTimer_Tick(object? sender, EventArgs e) //nag add ng animation para sa fade out effect
-            //   {
-            //    if (this.Opacity > 0.05)
-            //    {
-            //     this.Opacity -= 0.05;
-            //     }
-            //    else
-            //   {
-            //     fadeOutTimer.Stop();
-            //    this.Opacity = 0;
-            //    this.Hide();
-            //   this.Opacity = 1;
-            //   }
-            //   }
         }
         private void guna2Button1_Click(object sender, EventArgs e)
         {
