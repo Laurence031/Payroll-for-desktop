@@ -15,6 +15,7 @@ namespace payrollfinals.Forms
         public MainForm()
         {
             InitializeComponent();
+            DoubleBuffered = true;
 
             Load += MainForm_Load;
             btnDashboard.Click += (s, e) => ShowPage(_dashboardPage);

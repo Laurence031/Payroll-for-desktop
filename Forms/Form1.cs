@@ -24,6 +24,7 @@ namespace payrollfinals.Forms
         public Form1()
         {
             InitializeComponent();
+            DoubleBuffered = true;
         }
         private void guna2Button1_Click(object sender, EventArgs e)
         {
